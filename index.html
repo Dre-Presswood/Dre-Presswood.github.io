@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DeAndre Presswood</title>
+<meta name="claude:search" content="A personal website for a PhD hydrology student with three sections: an academic page, a science-outreach page called HydroSciGuy, and a Current Ongoings page that pitches a community-funded paid field program for undergraduates. It looks like an illustrated Sierra watershed in deep river blue, snow white and sediment ochre, with a live calculator that turns donations into funded student positions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Public+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE  personal academic site with an occasion streak: a field scientist who also does outreach
+   IDEA   a watershed field notebook: gauge-station blues, snow, sediment, hand-ruled data
+   PICTURE layered Sierra watershed (snowpack, valley, stream, sensor mast) heading every view
+   COLOUR river blue #0f4c75 dominant, snow white ground, sediment ochre #d08a2c accent; night #0a1622
+   TYPE   Fraunces for display, Public Sans for text
+   LAYOUT nav band, scene band with name over the sky, then sectioned content; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1622);--ink:light-dark(#0e1b26,#e8f0f6);--muted:light-dark(#4b5b68,#9fb2c2);--river:light-dark(#0f4c75,#4fa3d9);--deep:light-dark(#0a3352,#07111b);--ochre:light-dark(#b8741c,#e3a24c);--panel:light-dark(#eef4f8,#112334);--rule:light-dark(#cfdbe4,#21384d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,4vw,40px)}h3{font-size:21px}
+p{margin:.6em 0;max-width:68ch}
+a{color:var(--river)}
+.band{padding-block:clamp(28px,4vw,64px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.panel{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:20px}
+.muted{color:var(--muted)}
+.note{font-size:13.5px;color:var(--muted)}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr))}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;padding:10px max(5vw,16px)}
+.brand{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:19px;color:#fff;text-decoration:none;margin-right:auto}
+nav .tabs{display:flex;flex-wrap:wrap;gap:4px}
+nav .tabs a{color:#d7e7f3;text-decoration:none;padding:10px 14px;border-radius:999px;font-weight:500;min-height:44px;display:inline-flex;align-items:center}
+nav .tabs a:hover{background:rgba(255,255,255,.1)}
+nav .tabs a[aria-current=page]{background:#fff;color:#0a3352}
+nav a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--ochre);outline-offset:2px}
+</style>
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#academic">DeAndre Presswood</a>
+    <div class="tabs">
+      <a href="#academic" data-v="academic">Academic</a>
+      <a href="#hydrosciguy" data-v="hydrosciguy">HydroSciGuy</a>
+      <a href="#ongoings" data-v="ongoings">Current Ongoings</a>
+    </div>
+  </div>
+</nav>
+
+<style>
+.hero{position:relative;background:linear-gradient(#bfe0f3,#e9f5fb 62%);color:#0e1b26;overflow:hidden}
+:root[data-theme=dark] .hero{background:linear-gradient(#0b2238,#16405f 70%);color:#eef5fa}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .hero{background:linear-gradient(#0b2238,#16405f 70%);color:#eef5fa}}
+.hero svg{display:block;width:100%;height:clamp(220px,34vw,400px)}
+.hero .cap{position:absolute;left:max(5vw,16px);top:clamp(18px,4vw,48px);right:max(5vw,16px);max-width:640px}
+.hero h1{font-size:clamp(34px,5.4vw,60px)}
+.hero p{font-size:17px;margin-top:10px;max-width:46ch}
+@media(max-width:600px){.hero .cap{position:static;padding:22px 16px 0}.hero svg{height:200px}}
+</style>
+<header class="hero">
+  <div class="cap">
+    <h1 id="heroT">Water, snow and the people who study them</h1>
+    <p id="heroS">Hydrology PhD student, science communicator as HydroSciGuy, and builder of paid research paths for undergraduates.</p>
+  </div>
+  <svg viewBox="0 0 1200 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="far" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fa7c4"/><stop offset="1" stop-color="#a9c6da"/></linearGradient>
+      <linearGradient id="mid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f6f8f"/><stop offset="1" stop-color="#2d5873"/></linearGradient>
+      <linearGradient id="near" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5d7d4a"/><stop offset="1" stop-color="#3d5a33"/></linearGradient>
+      <linearGradient id="water" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1a6fa6"/><stop offset="1" stop-color="#0f4c75"/></linearGradient>
+      <g id="pine"><path d="M0 0 L-11 26 L-5 26 L-14 46 L-4 46 L-4 56 L4 56 L4 46 L14 46 L5 26 L11 26Z" fill="#24402a"/><path d="M0 0 L11 26 L5 26 L14 46 L4 46 L0 46Z" fill="#1a3020"/></g>
+    </defs>
+    <path d="M0 230 L140 120 L230 170 L360 70 L470 160 L560 110 L700 190 L820 90 L940 170 L1060 100 L1200 180 V400 H0Z" fill="url(#far)"/>
+    <path d="M360 70 L330 95 L352 92 L372 104 L392 88 Z M820 90 L792 112 L815 110 L834 120 L852 106Z M1060 100 L1036 120 L1058 117 L1076 126 L1090 114Z M140 120 L118 138 L140 135 L158 142Z" fill="#fff"/>
+    <path d="M0 290 L180 200 L320 250 L470 190 L620 260 L780 205 L960 270 L1200 220 V400 H0Z" fill="url(#mid)"/>
+    <path d="M470 190 L445 205 L470 203 L492 209Z M780 205 L758 218 L782 216 L800 222Z" fill="#e9f3f9"/>
+    <path d="M0 330 Q250 290 520 320 T1200 310 V400 H0Z" fill="url(#near)"/>
+    <path d="M0 372 C200 340 360 380 560 356 S900 330 1200 352 V378 C900 360 760 384 560 382 S220 368 0 392Z" fill="url(#water)"/>
+    <path d="M90 372 C150 364 190 366 240 362 M640 366 C700 360 760 358 820 356" stroke="#bfe3f7" stroke-width="2" fill="none" opacity=".7"/>
+    <g id="pines"></g>
+    <g transform="translate(905 288)">
+      <rect x="-3" y="0" width="6" height="76" fill="#2a2f35"/>
+      <rect x="-22" y="6" width="44" height="6" fill="#2a2f35"/>
+      <rect x="-24" y="16" width="20" height="16" rx="2" fill="#d08a2c"/>
+      <rect x="6" y="16" width="16" height="22" rx="2" fill="#e8edf1"/>
+      <path d="M-20 4 L20 4 L16 -6 L-16 -6Z" fill="#1f2a33"/>
+      <line x1="0" y1="76" x2="22" y2="88" stroke="#2a2f35" stroke-width="3"/>
+    </g>
+  </svg>
+</header>
+
+<main>
+<!-- ============ ACADEMIC ============ -->
+<style>
+.view{display:none}.view.on{display:block}
+.two{display:grid;gap:28px;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+.tags{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none;margin:12px 0}
+.tags li{background:var(--panel);border:1px solid var(--rule);border-radius:999px;padding:6px 12px;font-size:14.5px}
+.todo{border:1.5px dashed var(--ochre);border-radius:10px;padding:16px 18px;color:var(--muted)}
+.todo b{color:var(--ink)}
+.side dt{font-weight:700;margin-top:12px}.side dd{margin:2px 0 0}
+</style>
+<section class="view" id="v-academic">
+  <div class="band"><div class="wrap two">
+    <div>
+      <h2>Research</h2>
+      <p>I study how water moves through mountain watersheds: how snow becomes streamflow, how stream chemistry swings over a single day, and how the ground beneath a catchment shapes both. Much of my field work centers on Dog Valley, where specific geology makes for a useful test of how well models represent the subsurface.</p>
+      <ul class="tags">
+        <li>Snow hydrology</li><li>Diel stream chemistry</li><li>Hydrologic modeling</li><li>Geologic controls on runoff</li><li>Sediment and alkalinity</li><li>Field sensor networks</li><li>R</li>
+      </ul>
+      <h3 style="margin-top:28px">Publications and presentations</h3>
+      <div class="todo" style="margin-top:12px"><b>To fill in:</b> papers, posters and talks. Send your CV or Google Scholar link and this becomes a formatted list, newest first, with DOIs.</div>
+      <h3 style="margin-top:28px">Teaching and mentoring</h3>
+      <p>I mentor undergraduates through field and lab projects, and I am building a paid model for that mentorship. See <a href="#ongoings">Current Ongoings</a>.</p>
+    </div>
+    <aside class="panel side">
+      <h3>At a glance</h3>
+      <dl>
+        <dt>Position</dt><dd>PhD student, Hydrology</dd>
+        <dt>Institution and advisor</dt><dd class="muted">To fill in</dd>
+        <dt>Leadership</dt><dd>Chief Executive, <a href="https://streamemerge.wixsite.com/stream/join-us">Stream Emerge</a></dd>
+        <dt>Outreach</dt><dd><a href="#hydrosciguy">HydroSciGuy</a></dd>
+        <dt>CV</dt><dd class="muted">PDF link to add</dd>
+        <dt>Email</dt><dd class="muted">To add</dd>
+      </dl>
+    </aside>
+  </div></div>
+</section>
+
+<!-- ============ HYDROSCIGUY ============ -->
+<style>
+.hsg{background:var(--river);color:#fff}
+.hsg h2{color:#fff}.hsg p{color:#e3f0f8}
+.formats{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));margin-top:24px}
+.fmt{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:10px;padding:18px}
+.fmt h3{color:#fff;font-size:19px}.fmt p{font-size:15px;margin:.4em 0 0}
+.fmt svg{width:44px;height:44px;margin-bottom:8px}
+</style>
+<section class="view" id="v-hydrosciguy">
+  <div class="band hsg"><div class="wrap">
+    <h2>HydroSciGuy: hydrology for everyone</h2>
+    <p>HydroSciGuy is where the research leaves the journal. Short videos from the field, classroom visits, and plain-language explanations of where your water comes from and why snow matters for it.</p>
+    <div class="formats">
+      <div class="fmt"><svg viewBox="0 0 44 44"><rect x="4" y="10" width="28" height="24" rx="4" fill="#fff"/><path d="M32 18 L42 12 V32 L32 26Z" fill="#d08a2c"/></svg><h3>Field videos</h3><p>Snow pits, stream sampling and sensor checks, filmed where they happen.</p></div>
+      <div class="fmt"><svg viewBox="0 0 44 44"><rect x="6" y="6" width="32" height="22" rx="2" fill="#fff"/><rect x="18" y="28" width="8" height="10" fill="#d08a2c"/><rect x="12" y="36" width="20" height="3" fill="#fff"/></svg><h3>School and community talks</h3><p>K–12 classrooms, libraries and watershed groups. Hands-on, with real samples.</p></div>
+      <div class="fmt"><svg viewBox="0 0 44 44"><path d="M22 4 C22 4 8 20 8 28 a14 14 0 0 0 28 0 C36 20 22 4 22 4Z" fill="#fff"/><path d="M15 28 a7 7 0 0 0 7 7" stroke="#d08a2c" stroke-width="3" fill="none"/></svg><h3>Explainers</h3><p>What a hydrograph says, how snowpack is measured, why stream chemistry changes overnight.</p></div>
+      <div class="fmt"><svg viewBox="0 0 44 44"><circle cx="15" cy="16" r="7" fill="#fff"/><circle cx="31" cy="16" r="7" fill="#d08a2c"/><path d="M3 38 a12 10 0 0 1 24 0Z" fill="#fff"/><path d="M19 38 a12 10 0 0 1 24 0Z" fill="#d08a2c"/></svg><h3>Early career help</h3><p>Answers to the steady stream of student questions about getting into field science.</p></div>
+    </div>
+  </div></div>
+  <div class="band"><div class="wrap two">
+    <div>
+      <h3>Book a talk or collaborate</h3>
+      <p>Teachers, outreach coordinators and fellow science communicators can reach out about visits, guest spots and joint projects.</p>
+      <div class="todo" style="margin-top:12px"><b>To fill in:</b> HydroSciGuy social handles, two or three featured videos or posts, and a booking email.</div>
+    </div>
+    <div class="panel">
+      <h3>Featured topics</h3>
+      <ul style="margin:10px 0 0;padding-left:1.2em">
+        <li>Where does tap water come from in a snowmelt region?</li>
+        <li>A day in the life of a stream: diel sampling</li>
+        <li>How to measure the water in snow</li>
+        <li>What rocks have to do with river chemistry</li>
+      </ul>
+    </div>
+  </div></div>
+</section>
+
+<!-- ============ CURRENT ONGOINGS ============ -->
+<style>
+.lead{font-size:19px;max-width:62ch}
+.calc{display:grid;gap:24px;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:start}
+@media(max-width:760px){.calc{grid-template-columns:minmax(0,1fr)}}
+.ctl{display:grid;gap:14px}
+.ctl label{display:flex;justify-content:space-between;gap:10px;font-weight:500}
+.ctl output{font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--river);font-weight:700}
+input[type=range]{width:100%;accent-color:var(--ochre);height:32px}
+.result{background:var(--deep);color:#fff;border-radius:12px;padding:22px}
+.big{font-family:Fraunces,Georgia,serif;font-size:clamp(56px,9vw,88px);line-height:1;font-weight:700;color:#f2b866}
+.people{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0;min-height:40px}
+.people svg{width:28px;height:40px}
+.steps{font-variant-numeric:tabular-nums;font-size:15px;color:#d5e5f1;margin:0;padding-left:1.3em}
+.steps li{margin:4px 0}
+.presets{display:flex;flex-wrap:wrap;gap:8px}
+button{font:inherit;min-height:44px;padding:8px 14px;border-radius:8px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--river)}
+.proj{display:grid;gap:0;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));border-top:2px solid var(--ink)}
+.proj div{padding:14px 4px;border-bottom:1px solid var(--rule);display:grid;grid-template-columns:auto 1fr;gap:4px 14px}
+.proj .k{grid-row:span 2;width:12px;height:12px;border-radius:50%;margin-top:7px}
+.proj b{font-size:16.5px}.proj span{font-size:14.5px;color:var(--muted)}
+.week{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:16px}
+.week .panel h3{font-size:18px}
+.scale{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-weight:700}
+.scale span{background:var(--panel);border:1px solid var(--rule);border-radius:8px;padding:10px 14px}
+.scale i{color:var(--ochre);font-style:normal}
+.cta{background:var(--ochre);color:#1d1205}
+.cta h2{color:#1d1205}
+</style>
+<section class="view" id="v-ongoings">
+  <div class="band"><div class="wrap">
+    <h2>Paid Field Fellows: no more unpaid science</h2>
+    <p class="lead">Students message me from across the country, and especially from my own university, asking for any field experience at all. Some offer to work for free. That willingness is admirable, but unpaid research is not okay: it shuts out students who cannot afford to work for nothing, and people care more about science they are paid to do.</p>
+    <p>As an undergraduate I "volunteered" with my local soil and water conservation district, collecting and processing samples five hours a week for ten weeks. At the end they paid me $500. That experience is the seed of this idea: an undergraduate only needs about ten paid hours a week to get real research experience, and a local community can fund that directly.</p>
+    <p class="muted" style="font-size:15px">Working name; this is the pilot for a new, community-funded model of early-career science.</p>
+  </div></div>
+
+  <div class="band" style="padding-top:0"><div class="wrap">
+    <h2 style="font-size:28px;margin-bottom:16px">What a donation pays for</h2>
+    <div class="calc">
+      <div class="panel ctl">
+        <div><label for="don">Community donations <output id="donO"></output></label><input type="range" id="don" min="2000" max="30000" step="500" value="10000"></div>
+        <div><label for="rate">Hourly wage <output id="rateO"></output></label><input type="range" id="rate" min="10" max="30" step="0.5" value="20"></div>
+        <div><label for="hrs">Hours per week <output id="hrsO"></output></label><input type="range" id="hrs" min="5" max="15" step="1" value="10"></div>
+        <div><label for="wks">Weeks per term <output id="wksO"></output></label><input type="range" id="wks" min="6" max="16" step="1" value="10"></div>
+        <div><label for="ovh">Set aside for LLC, insurance, supplies <output id="ovhO"></output></label><input type="range" id="ovh" min="0" max="30" step="1" value="10"></div>
+        <div class="presets" aria-label="Presets">
+          <button type="button" data-p="10000,20,10,10,10">Pilot goal</button>
+          <button type="button" data-p="5000,10,5,10,0">My undergrad gig</button>
+          <button type="button" data-p="20000,22,10,15,12">Full year</button>
+        </div>
+      </div>
+      <div class="result" aria-live="polite">
+        <div class="big" id="nStu">4</div>
+        <div id="nLab" style="font-size:18px;font-weight:500">students paid for a full term</div>
+        <div class="people" id="ppl"></div>
+        <ol class="steps" id="work"></ol>
+      </div>
+    </div>
+    <p class="note">Figures are planning estimates you can adjust; actual wages, payroll taxes and insurance costs should be confirmed once the LLC is set up.</p>
+  </div></div>
+
+  <div class="band" style="background:var(--panel)"><div class="wrap">
+    <h2 style="font-size:28px">Projects students can join</h2>
+    <p>Every project produces data I will actually use in my research, so the work is real science, not busywork.</p>
+    <div class="proj" id="proj"></div>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <h2 style="font-size:28px;margin-bottom:16px">How a fellowship works</h2>
+    <div class="week">
+      <div class="panel"><h3>About 10 paid hours a week</h3><p>Field days, lab time and data entry fit around a full class load.</p></div>
+      <div class="panel"><h3>A weekly hour with me</h3><p>When needed: progress on your project, science questions and career advice.</p></div>
+      <div class="panel"><h3>Equipment on loan</h3><p>Basic field and lab gear is provided. Some sites need your own vehicle, but lab and campus projects do not.</p></div>
+      <div class="panel"><h3>Covered by an LLC</h3><p>The program runs through an LLC that holds the funds and liability, so students and donors deal with a real organization.</p></div>
+    </div>
+  </div></div>
+
+  <div class="band" style="padding-top:0"><div class="wrap">
+    <h2 style="font-size:28px;margin-bottom:14px">Built to scale</h2>
+    <div class="scale"><span>One watershed pilot</span><i>→</i><span>Model shared openly</span><i>→</i><span>Chapters through <a href="https://streamemerge.wixsite.com/stream/join-us">Stream Emerge</a></span></div>
+    <p style="margin-top:14px">If the pilot works, it becomes a template that Stream Emerge, the national organization I lead as chief executive, can carry to other campuses and watersheds.</p>
+  </div></div>
+
+  <div class="band cta"><div class="wrap two">
+    <div>
+      <h2>Fund a student, or apply to be one</h2>
+      <p>Local businesses, families and organizations can sponsor a full term or chip in. Students can ask to join the next cohort.</p>
+    </div>
+    <div class="todo" style="border-color:#1d1205;color:#1d1205"><b>To fill in:</b> donation link (once the LLC has a bank account) and a short student interest form or email.</div>
+  </div></div>
+</section>
+</main>
+
+<style>
+footer{background:var(--deep);color:#c9dbe8;font-size:14.5px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between}
+footer a{color:#fff}
+</style>
+<footer class="band" style="padding-block:28px"><div class="wrap">
+  <span>DeAndre Presswood · Hydrology</span>
+  <span><a href="#academic">Academic</a> · <a href="#hydrosciguy">HydroSciGuy</a> · <a href="#ongoings">Current Ongoings</a> · <a href="https://streamemerge.wixsite.com/stream/join-us">Stream Emerge</a></span>
+</div></footer>
+
+<script>
+{
+const P=[
+ ["Diel water sampling","Round-the-clock stream sampling to capture how chemistry swings across a day.","#1a6fa6","Vehicle"],
+ ["Geologic surveys in Dog Valley","Mapping specific geology to improve model inputs.","#8a5a2b","Vehicle"],
+ ["Snow sample collection","Snow pits and cores for water content and chemistry.","#7fa7c4","Vehicle"],
+ ["Plant identification","Vegetation surveys at field sites.","#3d7a3a","Vehicle"],
+ ["Sensor cleaning and upkeep","Keeping stream and weather sensors recording clean data.","#d08a2c","Vehicle"],
+ ["TSS and alkalinity analysis","Lab analysis of total suspended solids and alkalinity.","#0f4c75","Lab"],
+ ["Lab dishwashing and prep","Acid washing and prepping sample bottles and glassware.","#5b6b78","Lab"]
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+document.getElementById('proj').innerHTML=P.map(p=>`<div><i class="k" style="background:${p[2]}"></i><b>${esc(p[0])}</b><span>${esc(p[1])} ${p[3]==="Lab"?"No vehicle needed.":"Own vehicle helpful."}</span></div>`).join('');
+
+let s=7;const rnd=()=>(s=s*16807%2147483647)/2147483647;
+let pines='';for(let i=0;i<22;i++){const x=Math.round(rnd()*1200),sc=(.6+rnd()*.7).toFixed(2);if(x>860&&x<950)continue;pines+=`<use href="#pine" transform="translate(${x} ${300+Math.round(rnd()*26)}) scale(${sc})"/>`}
+document.getElementById('pines').innerHTML=pines;
+
+const $=id=>document.getElementById(id);
+const fm=n=>'$'+Math.round(n).toLocaleString('en-US');
+const fm2=n=>'$'+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+const person=c=>`<svg viewBox="0 0 28 40"><circle cx="14" cy="9" r="7" fill="${c}"/><path d="M2 40 V27 a12 12 0 0 1 24 0 V40Z" fill="${c}"/></svg>`;
+function calc(){
+  const d=+$('don').value,r=+$('rate').value,h=+$('hrs').value,w=+$('wks').value,o=+$('ovh').value;
+  $('donO').textContent=fm(d);$('rateO').textContent=fm2(r)+'/hr';$('hrsO').textContent=h+' hr';$('wksO').textContent=w+' wk';$('ovhO').textContent=o+'%';
+  const hours=h*w,per=r*hours,set=d*o/100,avail=d-set,n=Math.floor(avail/per),left=avail-n*per;
+  $('nStu').textContent=n;
+  $('nLab').textContent=(n===1?'student':'students')+' paid for a full term';
+  $('ppl').innerHTML=Array.from({length:n},()=>person('#f2b866')).join('')+(left>0?`<svg viewBox="0 0 28 40" style="opacity:.35">${person('#f2b866').replace(/<\/?svg[^>]*>/g,'')}</svg>`:'');
+  $('work').innerHTML=[
+    `Hours per student: ${h} hr/wk × ${w} wk = ${hours} hr`,
+    `Pay per student: ${hours} hr × ${fm2(r)}/hr = ${fm(per)}`,
+    `Set aside: ${fm(d)} × ${o}% = ${fm(set)}`,
+    `Available for wages: ${fm(d)} − ${fm(set)} = ${fm(avail)}`,
+    `Students: ${fm(avail)} ÷ ${fm(per)} = ${(avail/per).toFixed(2)} → ${n} full ${n===1?'term':'terms'}`,
+    `Left over: ${fm(avail)} − ${n} × ${fm(per)} = ${fm(left)}`
+  ].map(t=>`<li>${t}</li>`).join('');
+}
+['don','rate','hrs','wks','ovh'].forEach(id=>$(id).addEventListener('input',calc));
+document.querySelectorAll('[data-p]').forEach(b=>b.addEventListener('click',()=>{const v=b.dataset.p.split(',');['don','rate','hrs','wks','ovh'].forEach((id,i)=>$(id).value=v[i]);calc()}));
+calc();
+
+const H={academic:["Water, snow and the people who study them","Hydrology PhD student, science communicator as HydroSciGuy, and builder of paid research paths for undergraduates."],
+hydrosciguy:["HydroSciGuy","Science communication and community outreach about the water we all depend on."],
+ongoings:["Paying undergraduates to do real field science","A community-funded pilot: ten paid hours a week, real data, and a mentor."]};
+function route(){
+  const v=(location.hash||'#academic').slice(1);const k=H[v]?v:'academic';
+  document.querySelectorAll('.view').forEach(e=>e.classList.toggle('on',e.id==='v-'+k));
+  document.querySelectorAll('nav [data-v]').forEach(a=>{if(a.dataset.v===k)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+  $('heroT').textContent=H[k][0];$('heroS').textContent=H[k][1];
+  window.scrollTo(0,0);
+}
+addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>
