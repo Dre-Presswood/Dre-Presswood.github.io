@@ -216,11 +216,11 @@ video.bg.on{animation:none;transform:none}
   <div class="band"><div class="wrap cvband">
     <div>
       <div class="kick">Curriculum vitae</div>
-      <h2 style="font-size:clamp(28px,3.4vw,40px)">Education, presentations and awards</h2>
+      <h2 style="font-size:clamp(28px,3.4vw,40px)">Education, publications, presentations and awards</h2>
       <p class="muted">My full academic record, including past research at Georgia State University, Oak Ridge National Laboratory and the University of Northern Iowa.</p>
     </div>
     <!-- When cv.pdf is uploaded, replace this span with: <a class="cvbtn" href="cv.pdf" target="_blank" rel="noopener">View my CV →</a> -->
-    <span class="cvbtn" style="opacity:.55;cursor:default">CV coming soon</span>
+    <a class="cvbtn" href="cv.pdf" target="_blank" rel="noopener">View my CV <span aria-hidden="true">→</span></a>
   </div></div>
 </section>
 
@@ -349,7 +349,7 @@ details.how li{margin:4px 0}
 <section class="view" id="v-opportunities">
   <div class="band"><div class="wrap intro">
     <div>
-      <div class="kick">Current opportunities · Field Fellows · launching soon</div>
+      <div class="kick">Current opportunities · Field Fellows · launching January 20, 2027</div>
       <p class="stmt">Find out what it's really like to be a scientist, and earn a $2,000 award doing it.</p>
     </div>
     <div class="muted">
@@ -365,14 +365,18 @@ details.how li{margin:4px 0}
   .soon p{margin:8px 0 0;color:var(--muted);max-width:60ch}
   .ibtn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:12px 26px;border-radius:999px;background:var(--acc);color:#14110c;font-weight:600;text-decoration:none;white-space:nowrap}
   .ibtn:hover{filter:brightness(1.08)}
+  .tl{list-style:none;padding:0;margin:20px 0 0;display:flex;flex-wrap:wrap;gap:10px 0}
+  .tl li{display:flex;flex-direction:column;padding:0 22px 0 14px;border-left:2px solid var(--acc);font-size:14.5px}
+  .tl b{color:var(--ink);font-weight:600}.tl span{color:var(--muted)}
   .ibtn.off{background:transparent;color:var(--muted);border:1px solid #3a4246;font-weight:500;cursor:default}
   </style>
   <div class="band" style="padding-top:0"><div class="wrap">
     <div class="soon" id="interest">
       <div>
-        <span class="tag">Not launched yet</span>
-        <h3>Field Fellows hasn't started. I'm finding out who's interested.</h3>
+        <span class="tag">Launching January 20, 2027</span>
+        <h3>Field Fellows hasn't started yet. I'm finding out who's interested.</h3>
         <p>I'm gauging interest from UNR students and Wolfpack alumni before the first cohort. The interest form takes about two minutes, and joining the list doesn't commit you to anything.</p>
+        <ol class="tl"><li><b>Now</b><span>Interest list open</span></li><li><b>Mid-January</b><span>First four fellows chosen, training day</span></li><li><b>January 20</b><span>First cohort begins</span></li></ol>
       </div>
       <a class="ibtn js-form" href="#interest">Join the interest list <span aria-hidden="true">→</span></a>
     </div>
@@ -495,7 +499,7 @@ const H={
  research:["Deandre Presswood","Hydrologist studying how water, snow and carbon move through mountain watersheds.",["Ph.D. candidate, University of Nevada, Reno","PNNL Distinguished Graduate Research Fellow"]],
  hydrosciguy:["HydroSciGuy","Earth science for everyone, from the perspective of a young Black scientist.",["Field videos","Classroom visits","Explainers"]],
  news:["In the news","Stories, videos and publications about my science and HydroSciGuy.",["Vlogbrothers Creator Sponsorship","2 News Nevada","University of Nevada, Reno","PLOS Ecosystems"]],
- opportunities:["Real field science for the Wolfpack","Launching soon: a community-funded pilot for UNR undergraduates and alumni. The interest list is open now.",["Not launched yet","Interest list open"]]};
+ opportunities:["Real field science for the Wolfpack","Launching January 20, 2027: a community-funded pilot for UNR undergraduates and alumni. The interest list is open now.",["Launching January 20, 2027","Interest list open"]]};
 const hero=document.querySelector('.hero');const rmq=matchMedia('(prefers-reduced-motion: reduce)');let cur=null,tm=0;
 document.querySelectorAll('.hero img.bg').forEach(i=>{if(i.decode)i.decode().catch(()=>{})});
 function route(){
